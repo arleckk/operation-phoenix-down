@@ -1,0 +1,49 @@
+name: Bug / Error
+description: Something does not work as it should. / Algo no funciona como debería.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Never post passwords, room links with their password (`/k/...`), account files or personal data.**
+        **Nunca publiques contraseñas, enlaces de sala con su contraseña (`/k/...`), archivos de cuenta ni datos personales.**
+  - type: input
+    id: version
+    attributes:
+      label: Version / Versión
+      description: Shown in the launcher's title bar. / Aparece en el título del launcher.
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: role
+    attributes:
+      label: You were / Estabas
+      options:
+        - Playing in someone's room / Jugando en la sala de alguien
+        - Hosting / Siendo anfitrión
+        - Installing (importing my copy) / Instalando (importando mi copia)
+        - Training or Exploration / Entrenamiento o Exploración
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened / Qué pasó
+      description: What you did, what you expected and what you saw. Screenshots help. / Qué hiciste, qué esperabas y qué viste. Las capturas ayudan.
+    validations:
+      required: true
+  - type: textarea
+    id: system
+    attributes:
+      label: System / Sistema
+      description: Windows version, graphics card, resolution, renderer. / Versión de Windows, tarjeta gráfica, resolución, renderizador.
+      placeholder: "Windows 11, RTX 3060, 2560x1440, OpenGL"
+  - type: textarea
+    id: log
+    attributes:
+      label: Report or log / Reporte o registro
+      description: |
+        In the game: F8, «Save report», «Report on GitHub». Attach the zip that ends in `-github.zip`: it has no addresses, names or keys. Look at the screenshot before you attach it. Do not post the other zip or a raw `Game.log`. Never attach files of the original game (backups, APKs, paks) or links to them.
+        En el juego: F8, «Guardar reporte», «Reportar en GitHub». Adjunta el zip que termina en `-github.zip`: no lleva direcciones, nombres ni claves. Mira la captura antes de adjuntarla. No publiques el otro zip ni un `Game.log` sin limpiar. No adjuntes nunca archivos del juego original (respaldos, APK, paks) ni enlaces a ellos.
+      placeholder: Drag the file here / Arrastra el archivo aquí

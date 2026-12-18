@@ -1,0 +1,20 @@
+name: Question / Pregunta
+description: Something you could not find in the guide. / Algo que no encontraste en la guía.
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Look first at [SUPPORT.md](https://github.com/arleckk/operation-phoenix-down/blob/main/SUPPORT.md) and at `GUIA-GUIDE.html` in the package.
+        Mira primero [SUPPORT.md](https://github.com/arleckk/operation-phoenix-down/blob/main/SUPPORT.md) y `GUIA-GUIDE.html` en el paquete.
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question / Tu pregunta
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version / Versión
+      placeholder: "1.0.0"

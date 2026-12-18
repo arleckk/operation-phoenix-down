@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security problem / Problema de seguridad
+    url: https://github.com/arleckk/operation-phoenix-down/security/advisories/new
+    about: Report it privately, not in a public issue. / Repórtalo en privado, no en un issue público.
+  - name: Guide and FAQ / Guía y preguntas frecuentes
+    url: https://github.com/arleckk/operation-phoenix-down/blob/main/SUPPORT.md
+    about: Common problems and how to fix them. / Problemas comunes y cómo arreglarlos.

@@ -1,0 +1,45 @@
+name: Crash or freeze / Cierre inesperado o congelamiento
+description: The game or the launcher closed or froze. / El juego o el launcher se cerró o se congeló.
+labels: ["crash"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Never post passwords, room links with their password (`/k/...`), account files or personal data.**
+        **Nunca publiques contraseñas, enlaces de sala con su contraseña (`/k/...`), archivos de cuenta ni datos personales.**
+  - type: input
+    id: version
+    attributes:
+      label: Version / Versión
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: what
+    attributes:
+      label: What closed or froze / Qué se cerró o congeló
+      options:
+        - The game / El juego
+        - The launcher / El launcher
+        - The host's server / El servidor del anfitrión
+    validations:
+      required: true
+  - type: textarea
+    id: when
+    attributes:
+      label: When it happened / Cuándo pasó
+      description: What you were doing, and whether it repeats. / Qué hacías y si se repite.
+    validations:
+      required: true
+  - type: textarea
+    id: system
+    attributes:
+      label: System / Sistema
+      placeholder: "Windows 11, RTX 3060, OpenGL"
+  - type: textarea
+    id: log
+    attributes:
+      label: Logs / Registros
+      description: |
+        In the launcher: Settings › Help and support › «Report on GitHub…». Attach its `OPD-github-….zip`: it has no addresses, names or keys. Do not post a support zip or a raw `Game.log` in public. Never attach files of the original game (backups, APKs, paks) or links to them.
+        En el launcher: Ajustes › Ayuda y soporte › «Reportar en GitHub…». Adjunta su `OPD-github-….zip`: no lleva direcciones, nombres ni claves. No publiques un zip de soporte ni un `Game.log` sin limpiar. No adjuntes nunca archivos del juego original (respaldos, APK, paks) ni enlaces a ellos.

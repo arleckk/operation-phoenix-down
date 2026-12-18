@@ -1,0 +1,221 @@
+# Changelog
+
+Versions: `0.0.x` alpha, `0.x.y` and `1.x.y` beta, `2.0.0` and later release. Newest first.
+
+## 1.0.0 (public beta)
+
+The first public version. **It updates 0.0.14** (the one of 15 December 2026 or later) and keeps your account, your settings and
+your imported data: the launcher tells you when it is out, or use Settings › Version and updates › «Update from a zip…». From
+0.0.13, older versions or the first 0.0.14 builds, install it in a new folder. The host and the players must all be on 1.0.0.
+
+### Read this if you host
+
+A server that comes from 0.0.14 changes in these points. All of them have a switch in the admin panel.
+
+- **Custom rooms are off** until you turn them on (panel › Home, or Modes and rooms). With them off, the game hides the button.
+- **The Standard battle royale, Exploration and Training are played on each player's own PC**, so they never take a battle room of
+  yours. The panel brings each of them back to the server.
+- **The season is the mega season**, and the shop and the events change by themselves.
+- **New accounts start with the maximum of both currencies** and nothing else unlocked. The existing ones do not change by themselves:
+  panel › Gifts has a ready-made gift for that.
+
+### Added
+
+- **The mega season**: one free pass of 200 levels with the rewards of the five original passes, without an end. The weekly challenges go
+  round. The stars you had on 0.0.14 count, and what they already reach is delivered the first time you enter.
+- **A shop that moves**: it follows the original's five seasons on their dates, year after year, with each one's packs and featured
+  products, and the events come back on the days they had.
+- **The Standard battle royale against bots**, alone and on your own PC: 15, 30, 50 or 74 bots, Normal or Hard. The first time on each
+  map it prepares the bots' paths (10 to 15 minutes, once). It gives no rewards and does not count for the ranking.
+- **Who is in the queue**: the lobby's panel says how many people wait, for which mode and size.
+- **«Report on GitHub»**, in the game after F8 and in the launcher: a copy of the report without addresses, names or keys, and the form
+  already filled in. Nothing is sent by itself.
+- **H hides and shows the players' names** while you watch.
+- **A title and a banner for the alpha testers**, «Alpha Phoenix», given by the host.
+- **For hosts, a new admin panel**: a menu by task, a home page that says how the server is, a search that finds any setting, drawings of
+  the items, and new Shop, Events, Season and Gifts pages. Also «Unlock all» for chosen players and how many battle royale and
+  Blitz rooms can be open at once.
+
+### Changed
+
+- In a party, the modes for one player show locked, with the reason.
+- The launcher does not open a second game by mistake: the second one took the keyboard and the mouse.
+- The connection test from outside checks up to 16 battle ports (4 before).
+- On a Mac with Riftway or CrossOver, the renderer «Auto» is Direct3D 11.
+- Traditional Chinese: the package carries only translations of our own texts. Those of the original game that it never translated show
+  in English again. A few new texts of this version are still in English in Chinese and Japanese.
+- The web launcher runs on .NET 10. There is nothing to install.
+
+### Fixed
+
+Shooting:
+
+- **Single fire reaches its full rate.** Clicks faster than the gun lost every other shot; now a click made just before the gun is ready counts.
+- **Bursts are even**, and **full auto shoots after a roll** or a weapon switch if you kept the button down.
+
+Freezes and hitches:
+
+- **The hitch every ~7 seconds that grew during the match is gone.**
+- **No more freezes of several seconds the first time something appears** (a gun on the ground, a scope, a sound): what is needed at
+  that moment now loads first.
+- **Summons and monsters load before they are needed**: Bahamut froze the game for more than 3 seconds.
+
+In the match:
+
+- **A vehicle hurts once per run-over**, not several times.
+- **The Cloud Shadow's guard works**: 90 % less damage from the front.
+- **Crash boxes take the original's melee damage**, so they break much sooner with a blade.
+
+Watching:
+
+- **Next and previous go through every team** in Duo and Trio, not only one.
+- **The view no longer ends up inside the player's body** when you come back from the bird's-eye view.
+- Who stays to watch shows as «in a match», not offline.
+
+The rest:
+
+- **Linux / Proton: keys that pressed themselves.** The launcher keeps the system's input method away from the game. Tell us if it still
+  happens.
+- A new account can press START (the button said «Penalty {0}»).
+- The season pass has no white icons.
+- A host with several maps to prepare no longer gets stuck on one of them.
+
+### Known issues
+
+- On one PC the game shows no mouse cursor (B117). If it happens to you, try Direct3D 11 in Settings › Advanced › Renderer and tell us.
+- After jumping to a player on the other side of the map while watching, the scenery takes a few seconds to load.
+- The Mac package is experimental and has not been tried in this form on a real Mac. You cannot host from a Mac yet.
+
+## 0.0.14 (alpha)
+
+A bug-fix release with a new launcher, a Direct3D 11 renderer, two new languages and a first, experimental package for
+Mac. **It is a fresh install** in a new folder: it does not update 0.0.13, older versions or the first 0.0.14 builds,
+and it does not use their accounts or imported data (they stay where they are). From here on, versions update with
+the launcher's «Update from a zip…» and «Roll back» returns to the previous one. Host and friends must all be on
+0.0.14.
+
+### Updated on 2026-12-16
+
+The packages built again with fixes from the first night. **No reinstall**: with the 0.0.14 of 15 December, use the launcher's
+Settings › Version and updates › «Update from a zip…» with the new zip; your account and data stay. Both builds can play together,
+but the Tonberry, the bots and the maps' preparation are fixed on the host's side.
+
+- **Matches start while a map is being prepared** (B108): on a host with two battle ports, the second map to prepare held the
+  other port, so nothing started, not even Blitz, and nobody was told. Now only the map being prepared uses a port, and
+  everyone who waits for it sees the percentage.
+- **A map's preparation that gets stuck no longer blocks the host for an hour** (B110): after 5 minutes without progress it is
+  stopped and tried once more.
+- **The camera no longer stays at the back of the head** (B111) after jumping next to a wall or a box and taking a gun.
+- **A gun can always be reloaded again** (B115): after a moment of bad connection, a gun could refuse to reload for the rest of
+  the match.
+- **The Tonberry's special attack does damage** (B113): it only pushed you. As in the original, it leaves you with 1 health, and
+  kills you when you have 10 % or less.
+- **A bot killed in the waiting room plays the match** (B112): it stayed out and the match had one player less.
+- **«Recover access…» is back** (B109): Settings › Game data. It is where a player types the host's one-time code when the server
+  no longer knows their account.
+
+### Rebuilt on 2026-12-15
+
+The final 0.0.14 packages, built again with these fixes from the testers' first reports. The version is still 0.0.14,
+but the first builds are not updated and cannot play with this one: install the new Windows zip in a new folder.
+
+- **The Locker saves again** (B96): accounts made on 0.0.14 with a base look other than the first could not save any
+  cosmetic («Error de comunicación», 800401). Every hair the character editor offers is now yours.
+- **The waiting room waits for slow loaders** (B98): a player whose first load of the map takes a minute or more no
+  longer lands straight in the countdown; the room is held (up to 60 s more) until everyone has loaded.
+- **No more stuck inventory before the match** (B101): the same late load left the inventory open, skipped the style
+  choice and broke the controls for the whole match. Tip: do not start the game twice; the second window steals the
+  input.
+- **Spectating follows the player's view** (B99): the camera now turns with the player you watch, not only their
+  position.
+- **Bots open doors** (B100) instead of getting stuck on them.
+- **Style mastery's last level gives the style's Master outfit** (B102), as in the original, instead of 70 gil.
+- **Riftway, CrossOver and Proton** (B103): the Windows zip brings its own shader compiler and uses it there; some
+  shaders failed to convert with the one in the bottle.
+- **Hosts, the admin panel**: item names with a search picker, players found by number or nickname, gifts to many
+  players at once, the bot fill, and a check of every battle port (from here and from outside) that says how many
+  matches can run at once. The launcher's connection test now tries every battle port the host announces.
+
+### Added
+
+- **A new launcher** on Windows (the web launcher): Play, Host, Settings and the first-run wizard in one window, the
+  same options as before (firewall fix, connection wizard, maps, update from a zip, profile copies). It also runs on the
+  Steam Deck under Proton. It starts clean: settings, recent rooms and profiles of older versions are not taken over.
+- **The launcher tells you when a new version is out**, in Play and in Settings › «Version and updates»: what it brings,
+  its size, «Update», «Later» and «Skip this version». «Update» downloads it from GitHub (cancel and resume included),
+  checks it against the project's signed list and installs it with the same «Roll back» as always; never by itself, and
+  never while you play or host. **It starts with the first public version (1.0.0): until then 0.0.14 stays quiet.** When
+  it opens and every 12 hours the launcher asks GitHub for that public list; it sends nothing about you (GitHub sees your
+  IP address), and a switch turns it off. The Mac launcher only tells you and opens the releases page.
+- **Name your recent rooms** (FR5): Play › «Recent rooms» › the pencil gives a room any name you like, so a stream or a
+  screenshot no longer shows its address. The name stays on your PC.
+- **Direct3D 11 renderer** (Windows): the installer converts the game's shaders once (a new short phase, «shaders»),
+  and Settings › Advanced › «Renderer» offers Automatic, OpenGL or Direct3D 11. Automatic picks Direct3D 11 on AMD and
+  Intel integrated GPUs and keeps OpenGL elsewhere. If a Direct3D 11 session goes wrong, the launcher goes back to
+  OpenGL by itself and tells you once.
+- **Traditional Chinese** by our translator (the game, our in-game texts, the launcher and the server's messages),
+  and **Japanese**. The Japanese texts were machine-made and **not reviewed by a native speaker**: tell us what reads
+  wrong. The launcher picks your system's language; Settings changes it. A few new texts still show in English.
+- **Mac (experimental)**: `OperationPhoenixDown-0.0.14-Mac.zip`, a native Mac launcher (Apple Silicon) that
+  plays the Windows game through Wine with Direct3D 11 on Metal (DXMT). It needs **Riftway** or **CrossOver 25+**
+  installed. Read `README-MAC.txt` in the package. Hosting a room from a Mac
+  is not there yet: join a room opened on Windows.
+  The **Windows package also runs on a Mac with Riftway** (https://github.com/arleckk/riftway), tested and working: the steps
+  are in `README-MAC.txt` and in the Windows `README.txt`.
+- **Hosts: the server admin panel** (Host › «Manage the server»): status, logs, options, restarts and drain, database
+  backups with restore, map navigation, players (block with an expiry, mute, kick, access codes), notices, shops,
+  events, Blitz presets and a season calendar.
+- **The lobby shows who is there**: a small panel under the region says how many players are online, how many matches
+  are being played (Blitz, battle royale) and how many the server can run at once.
+
+### Changed
+
+- **The project's names are now only «Operation Phoenix Down»**: files, saved data and the way the game and the host
+  talk carry the new names and nothing of the old ones. That is why 0.0.14 is a fresh install and its players start
+  new accounts.
+- A recent room asks you to update only when it runs a newer version than yours.
+
+### Fixed
+
+- **Friends in a match show as «in a match»** (B104) instead of offline, and «hide my status» also hides there.
+- **A new install always imports your copy** (B107): the launcher remembered the import of the previous folder, skipped it and the
+  game stopped at «Failed to open descriptor file ../../../Game/Game.uproject». Now it looks at the folder's own data.
+- **The host's server panel opens again** (B105): «Manage the server» showed a black window and «The server's live-ops»
+  closed the launcher.
+- **«Open my room» only opens the room** (B106); the game starts with «Enter my room» or «Play in my room».
+- **DualSense over Bluetooth**: every input no longer lands on L2 / R2, and the pad no longer steals control from mouse
+  and keyboard (B95).
+- **Direct3D 11 with the texture cache**: no more crash entering Training; textures that Direct3D 11 cannot take
+  compressed are left to the normal load (B94).
+- **Weapons**: Chimeric Vengeance's charged laser works in ranked matches (B91); the Ifrit belt's kill reload works on
+  shotguns and SMGs (B92); the Infernal Cannon (Umbral Inferno and the Megaflare beam) and the Flare Thrower work
+  (B75); the Gil Toss cannot aim, as in the original (B76); dropped weapons show their own model (B77); the upgrade
+  machine no longer refuses an upgrade (B78); the Bomb Launcher absorbs a weakened Bomb to reload (B65).
+- **Controller**: Del on Settings › Controls › Controller › Buttons removes a binding (B93); a handheld no longer flips
+  between pad and keyboard every frame, and the game takes the focus at launch (B71).
+- **Mouse**: the hidden cursor no longer escapes to another monitor in the battle camera (B62), and a missing cursor
+  comes back by itself (B73).
+- **Matches**: in Duo / Trio battle royale the teammates no longer freeze in the air after the drop (B67); Blitz round 1
+  has its characters again (B68); a chocobo passenger is no longer stuck when the driver jumps off (B69); no more
+  falling through the map after climbing a fence (B70); an air gadget's rider no longer vanishes at 100 m (B86).
+- **Hosts**: matching no longer hangs on «Preparing the map for the chocobo» after an update (B63).
+- **AMD GPUs** without one OpenGL extension start the game (B66; AMD players: please confirm).
+- **Monsters**: the Cutter Machine's disks and the Bomb's breath hurt (B64); a hurt Bomb self-destructs (B83); the
+  Cutter's frozen blade is gone (B84); the Slug-Ray's sound stops when it dies (B87).
+- **Items**: Mog bells, medals, candies and tickets can be picked up (B81); the large green boxes put their items
+  where you can take them (B80); trading the Foresight ring away ends its view (B79).
+- Character creation: the hair styles match their thumbnails (B74).
+- «Missing game files» after a crash: the launcher repairs the install before starting the game, and a reinstall
+  keeps your account (B90).
+
+### Known issues
+
+- The Mac package has not been tried on a real Mac in this form yet. If it does not open, send us a screenshot of
+  macOS's message; Help › «Collect logs for support…» makes a zip for us.
+- Japanese is machine-made and unreviewed; some Chinese and Japanese texts show in English.
+- Intel UHD 620 may stay on the loading screen for a long time (B88): try Direct3D 11 and tell us.
+- A crash on a Midgar rooftop while charging materia (B89): send us the F8 zip if it happens.
+- Linux / Proton: ghost key presses may come from the input method; try the launch option
+  `XMODIFIERS=@im=none %command%` and tell us (B72).
+- As in the original: Tornado ends Blind only near the cloud's centre (B82); the Scorpion's weak spot takes no melee
+  crits (B85).
