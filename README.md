@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="../../releases/download/v1.0.0/OperationPhoenixDown-1.0.0-Windows.zip"><img src="images/download.png" alt="Download for Windows, version 1.0.0" height="76"></a>
+  <a href="../../releases/download/v1.0.1/OperationPhoenixDown-1.0.1-Windows.zip"><img src="images/download.png" alt="Download for Windows, version 1.0.1" height="76"></a>
 </p>
 
 <p align="center">
@@ -184,7 +184,7 @@ IP address, like any page that you visit. You can turn it off: **Settings** › 
 Download it only from this page. To be sure, open PowerShell in your downloads folder, paste this and press Enter:
 
 ```powershell
-Get-FileHash .\OperationPhoenixDown-1.0.0-Windows.zip -Algorithm SHA256
+Get-FileHash .\OperationPhoenixDown-1.0.1-Windows.zip -Algorithm SHA256
 ```
 
 The long code must be the same as the one in `SHA256SUMS.txt`, in [the downloads](../../releases/latest).

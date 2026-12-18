@@ -2,6 +2,36 @@
 
 Versions: `0.0.x` alpha, `0.x.y` and `1.x.y` beta, `2.0.0` and later release. Newest first.
 
+## 1.0.1 (public beta)
+
+A small update with a few fixes. **It updates 1.0.0 and 0.0.14** (the one of 15 December 2026 or later) and keeps your account, your
+settings and your imported data: the launcher tells you when it is out, or use Settings › Version and updates › «Update from a
+zip…». **The host and the players must all be on 1.0.1.**
+
+### New
+
+- **The counter at the top left shows players and bots apart**, as you voted (option C): how many players are left and, in
+  blue, how many bots. In teams it goes beside the teams left. In a match without bots it looks as before, and you can turn it
+  off in Settings › Graphics («Show players and bots apart»).
+
+### Fixed
+
+- **Defeating a player who is transformed (Cloud's summon and the like) defeats them.** They came back to their own body alive, with 290
+  HP at most instead of 200.
+- **Getting off the Air Gadget while you hold W no longer leaves you stuck.** You stood still until you let the key go and
+  pressed it again. The same when you get on: the key you hold goes on working.
+- **A rare crash in a gunfight is fixed:** the game could close while it drew the sparks of the bullets.
+- **The Armory and the Garage no longer stay on «Loading» for ever.** It happened with a weapon or a vehicle whose skin was chosen while
+  the server had everything unlocked, after the host went back to normal progress. The default look shows now; your choice is kept and
+  comes back if you get that skin or the host unlocks everything again.
+- **The launcher opens on a Windows 10 that misses its updates.** With some newer processors (AMD Ryzen 5000, Intel 11th generation, or
+  later) it closed at once, without a window or a message. Installing every Windows update is still a good idea.
+- **The first import takes a dragged file:** drop your `.npbk` on «Choose your copy…», or click it as before.
+- The same accounts can change their look in the Locker again: it answered with a communication error.
+- The wide picture of «Standard Match (local, bots only)» is no longer blocky.
+- **Admin panel, Gifts:** the testers' title and banner «Alpha Phoenix» are found by their name. On 1.0.0, search for their numbers:
+  171109001 and 92309001.
+
 ## 1.0.0 (public beta)
 
 The first public version. **It updates 0.0.14** (the one of 15 December 2026 or later) and keeps your account, your settings and
