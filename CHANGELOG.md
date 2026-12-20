@@ -2,6 +2,46 @@
 
 Versions: `0.0.x` alpha, `0.x.y` and `1.x.y` beta, `2.0.0` and later release. Newest first.
 
+## 1.0.2 (public beta)
+
+**Android arrives**, with a Windows installer, outfit presets and one account for all your devices. **It updates 1.0.1, 1.0.0 and 0.0.14**
+(the one of 15 December 2026 or later) and keeps your account, your settings and your imported data: the launcher tells you when it is
+out. **The host and the players must all be on 1.0.2.**
+
+### New
+
+- **Android, first public version.** Blitz, Training and Exploration on your phone, with touch controls, in the same rooms as the PC players. You
+  need a 64-bit phone with Android 9 or newer, about 5 GB free, and your own copy (the same `.npbk` as on the PC). A phone joins rooms and cannot open one, and the Standard battle royale stays on the PC. It is new and has
+  been tried on few phones: `README-Android.txt` has the steps.
+- **Your copy goes from your PC to your phone over Wi-Fi.** In the launcher, Settings › Game data › «Send to my phone»: point the phone's camera
+  at the QR, or type the code in the app. Only about 4 GB of the 8 travel, and only inside your own network. You can also move the
+  `.npbk` to the phone yourself, with about 12 GB free.
+- **A Windows installer.** No unzipping: it creates the shortcuts and an entry in Windows' apps. **Did you play the portable version?** It brings your
+  data, accounts and settings without importing again, and at the end it offers to delete the old folder. Your own copy of the game is
+  never deleted. The zip is still there for whoever prefers it.
+- **Outfit presets**, as you voted (option A): a new tab in the Locker with six slots. Save what you wear, give it a name and put it
+  on again with one button. They stay on your device, and each server has its own.
+- **The same account on several devices.** On the title, «Link a device»: one shows a code and the other types it. Once for each server.
+- **A key to put the gun away: Tab.** You run at full speed again without waiting, also when you carry only one gun. Press it again to
+  take the gun out. You can change the key in Settings › Controls.
+
+### Fixed
+
+- **The Specialty Shop slides sideways** when its cards do not fit on the screen.
+- **The health bar repairs itself** if it stays on the previous life after a respawn: it could show almost no health, and potions refused to
+  work because you were already healed.
+- **Linux and Steam Deck: the launcher measures the free space of the folder you choose**, not of another disk.
+- The import no longer shows a black window while it prepares the textures. Closing it stopped them.
+- **Hosts: the launcher's firewall check is right now.** On many PCs it said that everything was allowed when Windows was still blocking your room.
+- Admin panel, a player's page: the buttons no longer touch each other.
+
+### Known issues
+
+- Android: in Exploration, a monster far from you can stand still until you get closer.
+- Android: the Standard battle royale is locked.
+- Android: the copy over Wi-Fi is new and has not been tried on many networks. Guest networks and VPNs can block it.
+- Windows may warn about the installer, because it is new and not signed: «More info» and «Run anyway». Download it only from our page.
+
 ## 1.0.1 (public beta)
 
 A small update with a few fixes. **It updates 1.0.0 and 0.0.14** (the one of 15 December 2026 or later) and keeps your account, your

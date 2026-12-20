@@ -3,7 +3,8 @@
 </p>
 
 <p align="center">
-  <a href="../../releases/download/v1.0.1/OperationPhoenixDown-1.0.1-Windows.zip"><img src="images/download.png" alt="Download for Windows, version 1.0.1" height="76"></a>
+  <a href="../../releases/download/v1.0.2/OperationPhoenixDown-1.0.2-Windows-Setup.exe"><img src="images/download.png" alt="Download for Windows, version 1.0.2" height="76"></a>
+  <a href="../../releases/download/v1.0.2/OperationPhoenixDown-1.0.2-android.apk"><img src="images/download-android.png" alt="Download for Android, version 1.0.2" height="76"></a>
 </p>
 
 <p align="center">
@@ -15,7 +16,7 @@
 </p>
 
 The original mobile game closed its servers, and it could no longer be played. **We rebuilt it for PC**, so that you and your
-friends can play together again: keyboard, mouse or controller, on your own computer, for free.
+friends can play together again: keyboard, mouse or controller, on your own computer, for free. **And now on Android too.**
 
 This is the **public beta**. Some things will fail, and you can help us fix them.
 
@@ -33,7 +34,7 @@ This is the **public beta**. Some things will fail, and you can help us fix them
 
 You need these four things:
 
-- [ ] **A PC with Windows 10 or 11.** (Mac, Steam Deck or Linux? [Look here](#-mac-steam-deck-and-linux).)
+- [ ] **A PC with Windows 10 or 11.** ([Android phone](#-android)? [Mac, Steam Deck or Linux](#-mac-steam-deck-and-linux)?)
 - [ ] **15 GB of free space**, and ideally 16 GB of memory.
 - [ ] **Your own copy of the original game**, already installed in NoxPlayer (a free program that runs Android games on a PC), **with all
       its downloads finished**.
@@ -51,11 +52,14 @@ You need these four things:
 2. Next to the one that has the game, press **More** and then **Backup**.
 3. Choose where to save it. You get one big file that ends in **`.npbk`**. Remember where it is.
 
-### 2. Download and unzip
+### 2. Download and install
 
 1. Press the orange **Download for Windows** button, at the top of this page.
-2. When it finishes, **right-click** the file and choose **Extract All…**. Pick a folder of yours, like *Documents* or *Games*.
-3. Open the new folder and double-click **PhoenixDown**.
+2. When it finishes, double-click the file and follow the steps.
+3. **Did you play the portable version** (the one you unzip)? Say yes when it asks: it brings your data, your accounts and your settings, so
+   you can skip step 3. At the end it offers to delete the old folder.
+
+Would you rather not install anything? Get the `.zip` from [the downloads](../../releases/latest), unzip it and open **PhoenixDown**.
 
 <details>
 <summary>🛡️ <b>A blue window says “Windows protected your PC”</b> (this is normal)</summary>
@@ -121,6 +125,26 @@ one? **Roll back** returns you to the one before.
 
 Do you have 0.0.13 or an older one? Unzip this one into a **new folder**.
 
+## 📱 Android
+
+The first version for phones. It works, but it is new: expect some bugs.
+
+**You need** a 64-bit phone with Android 9 or newer (better with 6 GB of memory or more), about 5 GB free, and **your own copy**:
+the same `.npbk` as on the PC. Your PC sends it to the phone over Wi-Fi.
+
+1. On the phone, press **Download for Android**, at the top of this page, and open the file. Android asks you to allow the installation: accept it only for
+   this file.
+2. On your PC, open the launcher: **Settings › Game data › Send to my phone**. The phone and the PC must be on the same network.
+3. Point the phone's camera at the QR code, open the link, press **Open the app** and then **Connect**. Keep both open until the phone says **Ready to play**.
+4. Press **Play**, paste your friend's link on the title and press **Tap to Start**.
+
+A phone **joins** rooms; somebody opens them on a PC. Blitz, Training and Exploration work; the Standard battle royale is only for PC. To use the account of
+your PC, press **Link a device** on the title.
+
+**No launcher at hand?** Copy your `.npbk` to the phone yourself and press **Choose the file** (about 12 GB free; you can delete the file afterwards).
+
+**Something failed?** Press **Share logs** on the title and send us the file on [Discord](https://discord.gg/y2ujha6kR2).
+
 ## 🍎 Mac, Steam Deck and Linux
 
 It also works there, but with more steps and less testing:
@@ -166,7 +190,8 @@ you for money, it is not us.
 <summary><b>Where is my account?</b></summary>
 <br>
 
-In the room where you play: on your PC if you open it, or on your friend's. It is not shared between rooms.
+In the room where you play: on your PC if you open it, or on your friend's. It is not shared between rooms. To use it on another PC or on your
+phone, press **Link a device** on the title.
 </details>
 
 <details>
@@ -184,7 +209,7 @@ IP address, like any page that you visit. You can turn it off: **Settings** › 
 Download it only from this page. To be sure, open PowerShell in your downloads folder, paste this and press Enter:
 
 ```powershell
-Get-FileHash .\OperationPhoenixDown-1.0.1-Windows.zip -Algorithm SHA256
+Get-FileHash .\OperationPhoenixDown-1.0.2-Windows-Setup.exe -Algorithm SHA256
 ```
 
 The long code must be the same as the one in `SHA256SUMS.txt`, in [the downloads](../../releases/latest).
