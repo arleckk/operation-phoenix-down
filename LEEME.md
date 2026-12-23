@@ -3,8 +3,8 @@
 </p>
 
 <p align="center">
-  <a href="../../releases/download/v1.0.2/OperationPhoenixDown-1.0.2-Windows-Setup.exe"><img src="images/download-es.png" alt="Descargar para Windows, versión 1.0.2" height="76"></a>
-  <a href="../../releases/download/v1.0.2/OperationPhoenixDown-1.0.2-android.apk"><img src="images/download-android-es.png" alt="Descargar para Android, versión 1.0.2" height="76"></a>
+  <a href="../../releases/download/v1.0.3/OperationPhoenixDown-1.0.3-Windows-Setup.exe"><img src="images/download-es.png" alt="Descargar para Windows, versión 1.0.3" height="76"></a>
+  <a href="../../releases/download/v1.0.3/OperationPhoenixDown-1.0.3-android.apk"><img src="images/download-android-es.png" alt="Descargar para Android, versión 1.0.3" height="76"></a>
 </p>
 
 <p align="center">
@@ -211,7 +211,7 @@ cualquier página que visitas. Puedes apagarlo: **Ajustes** › **Versión y act
 Descárgala solo de esta página. Para estar seguro, abre PowerShell en tu carpeta de descargas, pega esto y pulsa Enter:
 
 ```powershell
-Get-FileHash .\OperationPhoenixDown-1.0.2-Windows-Setup.exe -Algorithm SHA256
+Get-FileHash .\OperationPhoenixDown-1.0.3-Windows-Setup.exe -Algorithm SHA256
 ```
 
 El código largo tiene que ser igual al de `SHA256SUMS.txt`, en [las descargas](../../releases/latest).
