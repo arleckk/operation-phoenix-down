@@ -2,6 +2,51 @@
 
 Versions: `0.0.x` alpha, `0.x.y` and `1.x.y` beta, `2.0.0` and later release. Newest first.
 
+## 1.0.3 (public beta)
+
+**Fuller matches, a stronger Ninja and many fixes from your reports.** **It updates 1.0.2, 1.0.1, 1.0.0 and 0.0.14** (the one of
+15 December 2026 or later) and keeps your account, your settings and your imported data: the launcher tells you when it is out.
+**The host and the players must all be on 1.0.3.**
+
+### New
+
+- **Late players join the match that is waiting.** While a battle royale is still in its waiting room, whoever queues for the
+  same mode goes into that match instead of opening another room. Two players who queue a minute apart now play together. In
+  trios with «Fill» on, the newcomer takes a free seat in a team.
+- **The Ninja's Blade Shift always takes you somewhere.** If the dagger hits nothing, you are moved to where it reached its
+  maximum range, and from the air you fall from there. A miss no longer wastes the whole cooldown.
+- **More chocobo eggs:** a match now gives one about one time in five (before, one in twelve).
+- **Hosts choose who creates custom matches.** In the admin panel, «Who creates custom rooms» can be «The list only», and on the
+  Players page each player gets «May create custom rooms». Everyone can still see the button, join a room with its key or an
+  invitation, and play.
+- **The home screen's server panel lists the matches in progress**, with the people left in each and the minutes played.
+
+### Fixed
+
+- **The search says when every room is full**, instead of counting the time as if a match were about to start.
+- **Killed in the waiting room:** you come back in the same room, not floating above Midgar.
+- **Downed in the waiting room:** you start the match on your feet, not downed and falling out of the helicopter.
+- **Shots at a Machinist on the hoverboard count**: the board is drawn where it really is.
+- **Poisoned Shinra boxes** no longer show «0» again and again.
+- **Fewer freezes after the drop**: what a battle royale uses for the first time is now loaded with the map.
+- **After turning into Cloud (Mimic)**, the damage numbers, the melee lock-on, the footsteps and the vending machines work again.
+- **Watching another player** no longer stutters.
+- **PC: the other players' kills** come in under the zone's timer, not over the minimap.
+- **Two music items without a name** that did not play are no longer given by «everything unlocked»: the original game never
+  released them.
+- **Android:** the game no longer closes at the first kill flash, and the bug report's picture is no longer upside down.
+- **Updating from the launcher** no longer fails with «Access is denied» when Windows holds a file for a moment.
+- **Linux with older Intel graphics:** the launcher tries another way to start the game by itself, and logs more when a start fails.
+- **Hosts:** the Host page no longer calls an address public when it is not (a provider's shared address or a VPN's).
+
+### Known issues
+
+- Android: in Exploration, a monster far from you can stand still until you get closer.
+- Android: the Standard battle royale is locked.
+- Android, 1v1 Blitz: one player could not move after dying twice before the round started. We could not reproduce it on PC yet:
+  if it happens to you, send the bug report from the game.
+- Windows may warn about the installer, because it is not signed: «More info» and «Run anyway». Download it only from our page.
+
 ## 1.0.2 (public beta)
 
 **Android arrives**, with a Windows installer, outfit presets and one account for all your devices. **It updates 1.0.1, 1.0.0 and 0.0.14**
